@@ -1,17 +1,22 @@
 {
-  "date": "2026-12-28",
-  "diesel": 2.035,
-  "petrol95": 1.641,
-  "lpg": 1.026,
+  "date": "2026-12-29",
+  "diesel": 2.08,
+  "petrol95": 1.685,
+  "lpg": 1.022,
   "source": "Lietuvos energetikos agentūra",
-  "sourceUrl": "https://www.ena.lt/Naujiena/kdk-20261228/",
-  "updatedAt": "2026-12-28T20:42:07+02:00",
+  "sourceUrl": "https://www.ena.lt/Naujiena/kdk-20261229/",
+  "updatedAt": "2026-12-29T18:17:04+02:00",
   "prev": {
-    "date": "2026-12-08",
-    "diesel": 2.129,
-    "petrol95": 1.684
+    "date": "2026-12-28",
+    "diesel": 2.035,
+    "petrol95": 1.641
   },
   "history": [
+    {
+      "date": "2026-12-29",
+      "diesel": 2.08,
+      "petrol95": 1.685
+    },
     {
       "date": "2026-12-28",
       "diesel": 2.035,
@@ -156,11 +161,6 @@
       "date": "2026-10-27",
       "diesel": 2.265,
       "petrol95": 1.958
-    },
-    {
-      "date": "2026-10-26",
-      "diesel": 2.222,
-      "petrol95": 1.925
     }
   ]
 }
